@@ -1,0 +1,14 @@
+node_modules
+dist
+*.local
+.env
+.DS_Store
+*.log
+./
+
+# Videos (screen recordings, walkthroughs) – kept out of GitHub
+*.mp4
+*.webm
+*.mov
+*.avi
+*.mkv

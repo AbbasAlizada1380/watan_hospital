@@ -1,0 +1,13 @@
+# Videos (screen recordings, walkthroughs) – kept out of GitHub
+*.mp4
+*.webm
+*.mov
+*.avi
+*.mkv
+
+# Archives and local files
+*.zip
+node_modules/
+.env
+.DS_Store
+*.log
